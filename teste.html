@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorena Nails - Joias e Agendamentos</title>
+    <style>
+        /* ------------------------------------------- */
+        /* ESTILOS BÁSICOS & MOBILE FIRST */
+        /* ------------------------------------------- */
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fcfcfc;
+            color: #444;
+        }
+        .header-top {
+            background-color: #A0522D; /* Marrom-dourado */
+            color: #fff;
+            padding: 15px 10px;
+            text-align: center;
+        }
+        .header-top h1 {
+            margin: 0;
+            font-size: 1.8em;
+            letter-spacing: 1px;
+        }
+        .container {
+            width: 95%; 
+            max-width: 1200px;
+            margin: 20px auto;
+            overflow: hidden;
+        }
+
+        /* --- Menu Rápido --- */
+        .quick-menu {
+            padding: 20px 0;
+            text-align: center;
+            background-color: #FFF8E1;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        .quick-menu h2 {
+            color: #A0522D;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        .quick-menu-buttons {
+            display: flex;
+            flex-wrap: wrap; 
+            justify-content: center;
+            gap: 10px;
+        }
+        .quick-menu-btn {
+            padding: 12px 20px;
+            background-color: #6A5ACD; /* Roxo para agendamento */
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s;
+            flex-grow: 1; 
+            max-width: 180px; 
+            font-size: 0.95em;
+        }
+        .quick-menu-btn.jewelry {
+            background-color: #A0522D; /* Marrom para joias */
+        }
+        .quick-menu-btn:hover {
+            opacity: 0.9;
+        }
+        
+        /* --- Catálogo (sem alteração de estilo) --- */
+        .catalog-section {
+            padding: 30px 0;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        .catalog-section h2 {
+            color: #A0522D;
+            margin-bottom: 25px;
+            font-size: 1.8em;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+        .product-card {
+            background: #fff;
+            padding: 15px;
+            border: 1px solid #eee;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        .product-card img {
+            width: 100%;
+            height: auto;
+            max-height: 200px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        .btn-buy {
+            background-color: #A0522D;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: block;
+            margin-top: 10px;
+        }
+
+        /* --- Agendamento (sem alteração de estilo) --- */
+        .schedule-section {
+            padding: 40px 0;
+            background-color: #F8F8FF;
+            text-align: center;
+        }
+        .schedule-section h2 {
+            color: #6A5ACD;
+            font-size: 1.8em;
+        }
+        .schedule-box {
+            background: #fff;
+            border: 2px solid #6A5ACD;
+            padding: 20px;
+            width: 90%;
+            margin: 20px auto;
+            border-radius: 8px;
+        }
+        .schedule-box ul {
+            list-style: none;
+            padding: 0;
+        }
+        .btn-schedule {
+            display: block;
+            width: 90%;
+            margin: 15px auto 0;
+            padding: 15px;
+            background: #6A5ACD;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            border-radius: 5px;
+        }
+        .btn-schedule:hover {
+            background: #483D8B;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #888;
+            font-size: 0.8em;
+        }
+
+        /* ------------------------------------------- */
+        /* MEDIA QUERY: AJUSTES PARA TELAS MAIORES (PC/Tablet) */
+        /* ------------------------------------------- */
+        @media (min-width: 768px) {
+            .header-top h1 {
+                font-size: 2.5em;
+                letter-spacing: 2px;
+            }
+            .quick-menu-buttons {
+                gap: 20px;
+            }
+            .quick-menu-btn {
+                flex-grow: 0;
+                max-width: none;
+            }
+            .container {
+                width: 90%;
+                margin: 30px auto;
+            }
+            .catalog-section h2 {
+                font-size: 2.2em;
+            }
+            .product-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+            }
+            .product-card img {
+                max-height: 250px;
+            }
+            .btn-buy {
+                display: inline-block;
+                width: auto;
+            }
+            .schedule-section h2 {
+                font-size: 2.2em;
+            }
+            .schedule-box {
+                width: 70%;
+                padding: 30px;
+            }
+            .btn-schedule {
+                width: auto;
+                display: inline-block;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-top">
+        <h1>💅 Lorena Nails & Joias ✨</h1>
+        <p>Elegância em Semi Joias e o Melhor Cuidado para Suas Mãos e Pés!</p>
+    </div>
+
+    <div class="container">
+        
+        <section class="quick-menu">
+            <h2>O que você deseja hoje?</h2>
+            <div class="quick-menu-buttons">
+                <a href="https://wa.me/5514996829237?text=Ola%21%20Gostaria%20de%20agendar%20um%20horario%20para%20Manicure." target="_blank" class="quick-menu-btn">Fazer Mão</a>
+                <a href="https://wa.me/5514996829237?text=Ola%21%20Gostaria%20de%20agendar%20um%20horario%20para%20Pedicure." target="_blank" class="quick-menu-btn">Fazer Pé</a>
+                <a href="https://wa.me/5514996829237?text=Ola%21%20Gostaria%20de%20agendar%20um%20horario%20para%20Mao%20e%20Pe." target="_blank" class="quick-menu-btn">Mão e Pé</a>
+
+                <a href="#catalogo" class="quick-menu-btn jewelry">Ver Anéis</a>
+                <a href="#catalogo" class="quick-menu-btn jewelry">Ver Colares</a>
+                <a href="#catalogo" class="quick-menu-btn jewelry">Ver Brincos</a>
+            </div>
+        </section>
+
+        
+        <section class="catalog-section" id="catalogo">
+            <h2>✨ Semi Joias em Destaque</h2>
+            
+            <div class="product-grid">
+                
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x300?text=Anel+Solitario" alt="Anel Solitário">
+                    <h3>Anel Solitário Brilhante</h3>
+                    <p>R$ 149,90</p>
+                    <a href="#" class="btn-buy">Ver Detalhes</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x300?text=Colar+Ponto+de+Luz" alt="Colar Ponto de Luz">
+                    <h3>Colar Ponto de Luz Classico</h3>
+                    <p>R$ 99,90</p>
+                    <a href="#" class="btn-buy">Ver Detalhes</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x300?text=Brinco+Argola" alt="Brinco Argola Grande">
+                    <h3>Brinco Argola Fina</h3>
+                    <p>R$ 79,90</p>
+                    <a href="#" class="btn-buy">Ver Detalhes</a>
+                </div>
+                </div>
+            
+            <p style="margin-top: 40px;"><a href="#" style="color: #A0522D; text-decoration: underline; font-weight: bold;">Ver Catálogo Completo</a></p>
+        </section>
+
+        
+    </div>
+    
+    <section class="schedule-section" id="agendamento">
+        <h2>💅 Marque seu Horário de Beleza</h2>
+        <div class="schedule-box">
+            <p>Combine seu look com unhas perfeitas! Fale conosco no WhatsApp para agendar seu horário.</p>
+            <p>Serviços disponíveis:</p>
+            <ul>
+                <li>Manicure Simples e Francesinha</li>
+                <li>Pedicure Completa e Relaxante</li>
+                <li>Esmaltação em Gel</li>
+            </ul>
+            
+            <a href="https://wa.me/5514996829237?text=Ola%21%20Gostaria%20de%20agendar%20um%20servico%20de%20unhas%20na%20Lorena%20Nails." target="_blank" class="btn-schedule">AGENDAR VIA WHATSAPP</a>
+            
+            <p style="margin-top: 15px; font-size: 0.9em; color: #777;">Atendimento de Terça a Sábado das 9h às 18h.</p>
+        </div>
+    </section>
+    
+    <footer>
+        &copy; 2025 Lorena Nails | Contato: (14) 99682-9237
+    </footer>
+
+</body>
+</html>
